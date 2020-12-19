@@ -11,3 +11,5 @@ Features:
 - Current indicator - four LEDs indicationg 25, 50 75 and 100% load
 - 5 rear side outputs - 4pin Molex MiniFit (Kasli type)
 
+![](https://user-images.githubusercontent.com/4325054/102700576-f332b100-424e-11eb-985f-9adb7eb3aa75.png)
+
