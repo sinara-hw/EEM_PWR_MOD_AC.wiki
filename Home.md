@@ -3,6 +3,7 @@ Features:
 
 - 8HP
 - 400W with forced cooling (25CFM), 200W with free air convection
+- 80-264V input range
 - IEC inlet on front panel
 - EMC filter
 - 12V LED
