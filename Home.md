@@ -1,4 +1,9 @@
+#EEM_PWR_MOD_AC
+
 EEM_PWR_MOD_AC is pluggable low cost power module for EEM
+
+Design files (schematics, PCB layouts, BOMs) can be found at [EEM_PWR_MOD_AC/releases](https://github.com/sinara-hw/EEM_PWR_MOD_AC/releases).
+
 Features:
 
 - 8HP
